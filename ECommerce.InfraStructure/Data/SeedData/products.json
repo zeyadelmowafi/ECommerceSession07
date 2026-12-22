@@ -1,0 +1,15 @@
+[
+  { "name": "Classic White T-Shirt", "description": "A soft cotton white t-shirt that goes with everything. Perfect for casual everyday wear.", "price": 120, "pictureUrl": "images/products/ClassicWhiteTShirt.jpeg", "brandId": 3, "typeId": 1 },
+  { "name": "Slim Fit Jeans", "description": "These mid-rise slim fit jeans are comfortable and easy to style.", "price": 350, "pictureUrl": "images/products/SlimFitJeans.jpg", "brandId": 4, "typeId": 2 },
+  { "name": "Denim Jacket", "description": "A timeless denim jacket for layering through the seasons.", "price": 500, "pictureUrl": "images/products/DenimJacket.jpg", "brandId": 4, "typeId": 3 },
+  { "name": "Cotton Hoodie", "description": "Soft and cozy cotton hoodie for relaxed everyday wear.", "price": 400, "pictureUrl": "images/products/CottonHoodie.jpg", "brandId": 1, "typeId": 1 },
+  { "name": "Formal Blazer", "description": "Tailored-fit blazer for formal occasions and smart outfits.", "price": 850, "pictureUrl": "images/products/FormalBlazer.jpg", "brandId": 5, "typeId": 3 },
+  { "name": "Summer Floral Dress", "description": "Flowy floral summer dress in a light, comfortable fabric.", "price": 450, "pictureUrl": "images/products/SummerFloralDress.jpg", "brandId": 2, "typeId": 3 },
+  { "name": "Men's Leather Jacket", "description": "Classic brown leather jacket with a timeless street style.", "price": 1200, "pictureUrl": "images/products/MensLeatherJacket.jpg", "brandId": 6, "typeId": 3 },
+  { "name": "Casual Sneakers", "description": "Lightweight sneakers for comfortable everyday wear.", "price": 600, "pictureUrl": "images/products/CasualSneakers.jpg", "brandId": 1, "typeId": 4 },
+  { "name": "Classic Black Dress Pants", "description": "Classic black trousers for office and formal occasions.", "price": 400, "pictureUrl": "images/products/ClassicBlackDressPants.jpg", "brandId": 3, "typeId": 2 },
+  { "name": "Knitted Sweater", "description": "A warm cable-knit sweater for cooler days.", "price": 550, "pictureUrl": "images/products/KnittedSweater.jpg", "brandId": 6, "typeId": 1 },
+  { "name": "Men's Polo Shirt", "description": "A classic short-sleeve polo shirt with a comfortable fit.", "price": 280, "pictureUrl": "images/products/MensPoloShirt.jpg", "brandId": 5, "typeId": 1 },
+  { "name": "Women's Trench Coat", "description": "A belted trench coat that layers well in changing weather.", "price": 950, "pictureUrl": "images/products/WomensTrenchCoat.jpeg", "brandId": 2, "typeId": 3 },
+  { "name": "Wool Scarf", "description": "A soft wool scarf to keep warm in cooler weather.", "price": 220, "pictureUrl": "images/products/WoolScarf.jpg", "brandId": 6, "typeId": 4 }
+]

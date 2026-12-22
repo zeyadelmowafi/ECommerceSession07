@@ -1,0 +1,16 @@
+@ECommerce.API_HostAddress = https://localhost:7162
+
+### Get all products
+GET {{ECommerce.API_HostAddress}}/api/products
+
+### Get one product
+GET {{ECommerce.API_HostAddress}}/api/products/1
+
+### Get brands
+GET {{ECommerce.API_HostAddress}}/api/products/brands
+
+### Get product types
+GET {{ECommerce.API_HostAddress}}/api/products/types
+
+### Get a product picture
+GET {{ECommerce.API_HostAddress}}/images/products/ClassicWhiteTShirt.jpeg
